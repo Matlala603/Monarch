@@ -1,0 +1,10 @@
+{
+  "name": "monarch-root",
+  "version": "1.0.0",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "postinstall": "npm install --prefix monarch/monarch/backend",
+    "start": "node monarch/monarch/backend/src/server.js"
+  }
+}
